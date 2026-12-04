@@ -23,10 +23,10 @@ let package = Package(
     ],
 
     dependencies: [
-        .package(url: "https://github.com/SimplyDanny/SwiftLintPlugins", from: "0.63.3"),
-        .package(url: "https://github.com/onevcat/Kingfisher.git", from: "8.10.0"),
-        .package(url: "https://github.com/firebase/firebase-ios-sdk", from: "12.14.0"),
-        .package(url: "https://github.com/airbnb/lottie-ios.git", from: "4.6.0")
+        .package(url: "https://github.com/SimplyDanny/SwiftLintPlugins", from: "0.65.1"),
+        .package(url: "https://github.com/onevcat/Kingfisher.git", from: "8.17.0"),
+        .package(url: "https://github.com/firebase/firebase-ios-sdk", from: "12.19.3"),
+        .package(url: "https://github.com/airbnb/lottie-ios.git", from: "4.6.1")
     ],
 
     targets: [
